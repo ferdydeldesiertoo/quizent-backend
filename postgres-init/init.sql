@@ -1,0 +1,2 @@
+CREATE DATABASE quiz_db;
+CREATE DATABASE game_db;
